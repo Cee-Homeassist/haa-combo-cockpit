@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "start_date": "2026-12-01",
+  "start_eur": 10000.0,
+  "close_asof": "2026-12-18",
+  "models": {
+    "SIMPLE": {
+      "value_eur": 10007.91,
+      "positions": [
+        {
+          "ticker": "BIL",
+          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)",
+          "isin": "LU1190417599",
+          "target_pct": 100.0
+        }
+      ],
+      "reason": "Canary",
+      "start_execution": "2026-12-01",
+      "signal_for_hold": "2026-11-30",
+      "next_preview": [
+        {
+          "ticker": "BIL",
+          "target_pct": 100.0,
+          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)"
+        }
+      ],
+      "next_reason": "Canary",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "value": 10000.0,
+          "kind": "open"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 9997.0,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9997.64,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 9998.28,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9998.92,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 10000.85,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 10001.49,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 10002.13,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 10002.77,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-11",
+          "value": 10003.42,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 10005.34,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 10005.98,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 10006.63,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 10007.27,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 10007.91,
+          "kind": "close"
+        }
+      ]
+    },
+    "G8": {
+      "value_eur": 10007.91,
+      "positions": [
+        {
+          "ticker": "BIL",
+          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)",
+          "isin": "LU1190417599",
+          "target_pct": 100.0
+        }
+      ],
+      "reason": "Canary",
+      "start_execution": "2026-12-01",
+      "signal_for_hold": "2026-11-30",
+      "next_preview": [
+        {
+          "ticker": "BIL",
+          "target_pct": 100.0,
+          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)"
+        }
+      ],
+      "next_reason": "Canary",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "value": 10000.0,
+          "kind": "open"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 9997.0,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-02",
+          "value": 9997.64,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-03",
+          "value": 9998.28,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9998.92,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-07",
+          "value": 10000.85,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-08",
+          "value": 10001.49,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-09",
+          "value": 10002.13,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-10",
+          "value": 10002.77,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-11",
+          "value": 10003.42,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-14",
+          "value": 10005.34,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-15",
+          "value": 10005.98,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-16",
+          "value": 10006.63,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 10007.27,
+          "kind": "close"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 10007.91,
+          "kind": "close"
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-19T15:43:30+01:00"
+}
