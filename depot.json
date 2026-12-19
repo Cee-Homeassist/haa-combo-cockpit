@@ -21,7 +21,8 @@
         {
           "ticker": "BIL",
           "target_pct": 100.0,
-          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)"
+          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)",
+          "isin": "LU1190417599"
         }
       ],
       "next_reason": "Canary",
@@ -120,7 +121,8 @@
         {
           "ticker": "BIL",
           "target_pct": 100.0,
-          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)"
+          "name": "Amundi Smart Overnight Return UCITS ETF (Acc)",
+          "isin": "LU1190417599"
         }
       ],
       "next_reason": "Canary",
@@ -203,5 +205,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T15:53:14+01:00"
+  "updated_at": "2026-12-19T15:57:17+01:00"
 }
