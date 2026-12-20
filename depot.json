@@ -43,28 +43,28 @@
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.7402252347317229,
+          "momentum_pct": -0.7402234871834446,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.6083616019898106,
+          "momentum_pct": 1.608365879526391,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": 0.051854631065131884,
+          "momentum_pct": 0.05185035940347971,
           "roles": [
             "Safe Haven"
           ]
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.7402252347317229,
+      "next_canary_momentum_pct": -0.7402234871834446,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -240,7 +240,7 @@
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.6801818115009803,
+          "momentum_pct": -1.6801795262751718,
           "roles": [
             "Risiko"
           ]
@@ -254,7 +254,7 @@
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.25735274437091,
+          "momentum_pct": -7.257354492138004,
           "roles": [
             "Risiko"
           ]
@@ -275,7 +275,7 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": 0.051854631065131884,
+          "momentum_pct": 0.05185035940347971,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -283,28 +283,28 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -0.8754971226338171,
+          "momentum_pct": -0.8755015055855991,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.7402252347317229,
+          "momentum_pct": -0.7402234871834446,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.6083616019898106,
+          "momentum_pct": 1.608365879526391,
           "roles": [
             "Safe Haven"
           ]
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.7402252347317229,
+      "next_canary_momentum_pct": -0.7402234871834446,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -473,5 +473,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-20T19:01:18+01:00"
+  "updated_at": "2026-12-20T19:04:39+01:00"
 }
