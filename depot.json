@@ -26,7 +26,7 @@
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.7402252347317229,
+      "next_canary_momentum_pct": -0.7402270255264243,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -192,7 +192,7 @@
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.7402252347317229,
+      "next_canary_momentum_pct": -0.7402270255264243,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -361,5 +361,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-20T11:05:38+01:00"
+  "updated_at": "2026-12-20T14:25:36+01:00"
 }
