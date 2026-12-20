@@ -26,6 +26,72 @@
         }
       ],
       "next_reason": "Canary",
+      "next_canary_momentum_pct": -0.7402270255264243,
+      "next_best_safe": "BIL",
+      "next_signal_final": false,
+      "next_execution_date": "2027-01-04",
+      "signal_history": [
+        {
+          "month": "2026-12",
+          "allocations": [
+            {
+              "ticker": "BIL",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "Canary",
+          "before_start": false,
+          "current": true
+        },
+        {
+          "month": "2026-11",
+          "allocations": [
+            {
+              "ticker": "SPYI",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "SPYI",
+          "before_start": true,
+          "current": false
+        },
+        {
+          "month": "2026-10",
+          "allocations": [
+            {
+              "ticker": "BIL",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "Canary",
+          "before_start": true,
+          "current": false
+        },
+        {
+          "month": "2026-09",
+          "allocations": [
+            {
+              "ticker": "BIL",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "Canary",
+          "before_start": true,
+          "current": false
+        },
+        {
+          "month": "2026-08",
+          "allocations": [
+            {
+              "ticker": "SPYI",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "SPYI",
+          "before_start": true,
+          "current": false
+        }
+      ],
       "history": [
         {
           "date": "2026-12-01",
@@ -126,6 +192,96 @@
         }
       ],
       "next_reason": "Canary",
+      "next_canary_momentum_pct": -0.7402270255264243,
+      "next_best_safe": "BIL",
+      "next_signal_final": false,
+      "next_execution_date": "2027-01-04",
+      "signal_history": [
+        {
+          "month": "2026-12",
+          "allocations": [
+            {
+              "ticker": "BIL",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "Canary",
+          "before_start": false,
+          "current": true
+        },
+        {
+          "month": "2026-11",
+          "allocations": [
+            {
+              "ticker": "SPY",
+              "target_pct": 25.0
+            },
+            {
+              "ticker": "IWM",
+              "target_pct": 25.0
+            },
+            {
+              "ticker": "VEA",
+              "target_pct": 25.0
+            },
+            {
+              "ticker": "DBC",
+              "target_pct": 25.0
+            }
+          ],
+          "reason": "G8",
+          "before_start": true,
+          "current": false
+        },
+        {
+          "month": "2026-10",
+          "allocations": [
+            {
+              "ticker": "BIL",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "Canary",
+          "before_start": true,
+          "current": false
+        },
+        {
+          "month": "2026-09",
+          "allocations": [
+            {
+              "ticker": "BIL",
+              "target_pct": 100.0
+            }
+          ],
+          "reason": "Canary",
+          "before_start": true,
+          "current": false
+        },
+        {
+          "month": "2026-08",
+          "allocations": [
+            {
+              "ticker": "IWM",
+              "target_pct": 25.0
+            },
+            {
+              "ticker": "VEA",
+              "target_pct": 25.0
+            },
+            {
+              "ticker": "DBC",
+              "target_pct": 25.0
+            },
+            {
+              "ticker": "VNQ",
+              "target_pct": 25.0
+            }
+          ],
+          "reason": "G8",
+          "before_start": true,
+          "current": false
+        }
+      ],
       "history": [
         {
           "date": "2026-12-01",
@@ -205,5 +361,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-20T10:37:27+01:00"
+  "updated_at": "2026-12-20T10:59:22+01:00"
 }
