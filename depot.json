@@ -36,7 +36,7 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 0.2689539815502323,
+          "momentum_pct": 0.26895154146075184,
           "roles": [
             "Filter"
           ]
@@ -57,7 +57,7 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": 0.05185035940347971,
+          "momentum_pct": 0.05185462882058567,
           "roles": [
             "Safe Haven"
           ]
@@ -234,7 +234,7 @@
       "momentum": [
         {
           "ticker": "SPY",
-          "momentum_pct": 0.2689539815502323,
+          "momentum_pct": 0.26895154146075184,
           "roles": [
             "Risiko"
           ]
@@ -248,7 +248,7 @@
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -4.110582966749218,
+          "momentum_pct": -4.1105845771807346,
           "roles": [
             "Risiko"
           ]
@@ -276,7 +276,7 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": 0.05185035940347971,
+          "momentum_pct": 0.05185462882058567,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -284,7 +284,7 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -0.87549663027017,
+          "momentum_pct": -0.8754970331355055,
           "roles": [
             "Risiko"
           ]
@@ -319,19 +319,19 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 0.2689539815502323,
+          "momentum_pct": 0.26895154146075184,
           "top_four": true,
           "positive": true
         },
         {
           "ticker": "IEF",
-          "momentum_pct": 0.05185035940347971,
+          "momentum_pct": 0.05185462882058567,
           "top_four": true,
           "positive": true
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -0.87549663027017,
+          "momentum_pct": -0.8754970331355055,
           "top_four": false,
           "positive": false
         },
@@ -343,7 +343,7 @@
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -4.110582966749218,
+          "momentum_pct": -4.1105845771807346,
           "top_four": false,
           "positive": false
         },
@@ -524,5 +524,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T18:15:47+01:00"
+  "updated_at": "2026-12-21T19:15:51+01:00"
 }
