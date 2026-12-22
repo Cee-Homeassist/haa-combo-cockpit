@@ -36,7 +36,7 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 0.8327438518002717,
+          "momentum_pct": 0.8327458763581874,
           "roles": [
             "Filter"
           ]
@@ -50,14 +50,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.6194645004837915,
+          "momentum_pct": 1.6194602224799792,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.20116004235603002,
+          "momentum_pct": -0.2011559835060156,
           "roles": [
             "Safe Haven"
           ]
@@ -239,14 +239,14 @@
       "momentum": [
         {
           "ticker": "SPY",
-          "momentum_pct": 0.8327438518002717,
+          "momentum_pct": 0.8327458763581874,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.3927530060541482,
+          "momentum_pct": -1.3927507141476558,
           "roles": [
             "Risiko"
           ]
@@ -274,14 +274,14 @@
         },
         {
           "ticker": "VNQ",
-          "momentum_pct": 5.257085597232802,
+          "momentum_pct": 5.257085122311544,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.20116004235603002,
+          "momentum_pct": -0.2011559835060156,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -289,7 +289,7 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.3196653757057337,
+          "momentum_pct": -1.3196632163234745,
           "roles": [
             "Risiko"
           ]
@@ -303,7 +303,7 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.6194645004837915,
+          "momentum_pct": 1.6194602224799792,
           "roles": [
             "Safe Haven"
           ]
@@ -312,7 +312,7 @@
       "g8_ranked": [
         {
           "ticker": "VNQ",
-          "momentum_pct": 5.257085597232802,
+          "momentum_pct": 5.257085122311544,
           "top_four": true,
           "positive": true
         },
@@ -324,25 +324,25 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 0.8327438518002717,
+          "momentum_pct": 0.8327458763581874,
           "top_four": true,
           "positive": true
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.20116004235603002,
+          "momentum_pct": -0.2011559835060156,
           "top_four": true,
           "positive": false
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.3196653757057337,
+          "momentum_pct": -1.3196632163234745,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.3927530060541482,
+          "momentum_pct": -1.3927507141476558,
           "top_four": false,
           "positive": false
         },
@@ -534,5 +534,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T18:15:48+01:00"
+  "updated_at": "2026-12-22T19:15:44+01:00"
 }
