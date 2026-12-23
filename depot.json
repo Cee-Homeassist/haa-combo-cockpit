@@ -50,14 +50,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.619466772874989,
+          "momentum_pct": 1.6194644246565804,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.20116227267100162,
+          "momentum_pct": -0.20116430321510947,
           "roles": [
             "Safe Haven"
           ]
@@ -253,7 +253,7 @@
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -3.131962768954483,
+          "momentum_pct": -3.131964395821607,
           "roles": [
             "Risiko"
           ]
@@ -274,14 +274,14 @@
         },
         {
           "ticker": "VNQ",
-          "momentum_pct": 5.257085597232802,
+          "momentum_pct": 5.257085122311544,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.20116227267100162,
+          "momentum_pct": -0.20116430321510947,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -289,7 +289,7 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.3196610123933779,
+          "momentum_pct": -1.319665331157502,
           "roles": [
             "Risiko"
           ]
@@ -303,7 +303,7 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.619466772874989,
+          "momentum_pct": 1.6194644246565804,
           "roles": [
             "Safe Haven"
           ]
@@ -312,7 +312,7 @@
       "g8_ranked": [
         {
           "ticker": "VNQ",
-          "momentum_pct": 5.257085597232802,
+          "momentum_pct": 5.257085122311544,
           "top_four": true,
           "positive": true
         },
@@ -330,13 +330,13 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.20116227267100162,
+          "momentum_pct": -0.20116430321510947,
           "top_four": true,
           "positive": false
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.3196610123933779,
+          "momentum_pct": -1.319665331157502,
           "top_four": false,
           "positive": false
         },
@@ -348,7 +348,7 @@
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -3.131962768954483,
+          "momentum_pct": -3.131964395821607,
           "top_four": false,
           "positive": false
         },
@@ -542,5 +542,5 @@
     "deposit_rate_pct": 2.5,
     "effective_date": "2026-09-16"
   },
-  "updated_at": "2026-12-23T14:15:54+01:00"
+  "updated_at": "2026-12-23T15:15:54+01:00"
 }
