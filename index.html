@@ -34,8 +34,8 @@ function renderModel(d,key,prefix){
  $(prefix+'-positions').innerHTML=v.positions.map(x=>`<div class="compact-row"><div><strong>${esc(x.name||x.ticker)}</strong><div class="small">${esc(x.ticker)} · ISIN ${esc(x.isin||'nicht verfügbar')}</div></div><strong>${pct.format(x.target_pct)} %</strong></div>`).join('');
  const old=new Map(v.positions.map(x=>[x.ticker,x])),next=new Map(v.next_preview.map(x=>[x.ticker,x]));
  const changed=[...new Set([...old.keys(),...next.keys()])].some(t=>Math.abs((Number(old.get(t)?.target_pct)||0)-(Number(next.get(t)?.target_pct)||0))>1e-7);
- const display=(x,oldx)=>{const nm=x.name||oldx?.name||x.ticker,isin=x.isin||oldx?.isin||'nicht verfügbar';return `${esc(nm)} · ${esc(x.ticker)} · ISIN ${esc(isin)}`};
- if(!changed){$(prefix+'-preview').innerHTML='<strong>Unverändert:</strong> '+v.next_preview.map(x=>`${display(x,old.get(x.ticker))} · ${pct.format(x.target_pct)} %`).join('<br>');return}
+ const display=(x,oldx)=>{const nm=x.name||oldx?.name||x.ticker,isin=x.isin||oldx?.isin||'nicht verfügbar';return `<strong>${esc(nm)}</strong><div class="small">${esc(x.ticker)} · ISIN ${esc(isin)}</div>`};
+ if(!changed){$(prefix+'-preview').innerHTML='<strong>Unverändert:</strong>'+v.next_preview.map(x=>`<div class="compact-row"><div>${display(x,old.get(x.ticker))}</div><strong>${pct.format(x.target_pct)} %</strong></div>`).join('');return}
  const adds=v.next_preview.filter(x=>Math.abs(Number(x.target_pct)-(Number(old.get(x.ticker)?.target_pct)||0))>1e-7).map(x=>{const before=Number(old.get(x.ticker)?.target_pct)||0;return `<div class="compact-row"><div>${display(x,old.get(x.ticker))}<div class="small">${before===0?'Neu':'Zielgewicht geändert'}</div></div><strong>${pct.format(before)} % → ${pct.format(x.target_pct)} %</strong></div>`}).join('');
  const removed=v.positions.filter(x=>!next.has(x.ticker)).map(x=>`<div class="compact-row"><div>${display(x)}<div class="small">Nicht mehr vorgesehen</div></div><strong>${pct.format(x.target_pct)} % → 0,00 %</strong></div>`).join('');
  $(prefix+'-preview').innerHTML='<strong>Voraussichtliche Änderungen:</strong>'+adds+removed;
