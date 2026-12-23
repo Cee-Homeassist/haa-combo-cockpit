@@ -9,12 +9,19 @@
 (()=>{'use strict';const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), euro=new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}), pct=new Intl.NumberFormat('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2}), stamp=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'short',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});let last=null;const deDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'')?s.split('-').reverse().join('.'):'–';const reasons={Canary:'Defensiv · TIP',Filter:'Defensiv · SPY-Filter',Top4:'Defensiv · Momentum',SPYI:'Investiert · SPYI',G8:'Investiert · G8'};
 function renderRate(d){
  const el=$('ecb-status'),v=d.ecb_rate;
- if(!v||!['ecb','fallback'].includes(v.source)||typeof v.deposit_rate_pct!=='number'||!Number.isFinite(v.deposit_rate_pct)||!/^\d{4}-\d{2}-\d{2}$/.test(v.as_of||'')||!/^\d{4}-\d{2}-\d{2}$/.test(v.effective_date||'')){
+ if(!v||!['ecb','fred','ecb_web','fallback'].includes(v.source)||typeof v.deposit_rate_pct!=='number'||!Number.isFinite(v.deposit_rate_pct)||!/^\d{4}-\d{2}-\d{2}$/.test(v.as_of||'')||!/^\d{4}-\d{2}-\d{2}$/.test(v.effective_date||'')){
+   el.textContent='EZB-Zinsquelle nicht verfügbar. Bitte den Datenlauf prüfen.';el.classList.toggle('warn',true);return;
+ }
+ if((['ecb','fred'].includes(v.source)&&!/^\d{4}-\d{2}-\d{2}$/.test(v.last_observation||''))||(v.source==='ecb_web'&&!/^\d{4}-\d{2}-\d{2}$/.test(v.checked_at||''))){
    el.textContent='EZB-Zinsquelle nicht verfügbar. Bitte den Datenlauf prüfen.';el.classList.toggle('warn',true);return;
  }
  const date=deDate(v.as_of), rate=pct.format(v.deposit_rate_pct)+' %',since=deDate(v.effective_date);
  if(v.source==='ecb'&&/^\d{4}-\d{2}-\d{2}$/.test(v.last_observation||'')){
    el.textContent='EZB-Einlagesatz: '+rate+' für Modell-Schluss '+date+' (letzter bekannter Satz) · automatisch von der EZB · Daten bis '+deDate(v.last_observation)+'. EUR-Geldmarkt/IEF sind Näherungen.';el.classList.toggle('warn',false);
+ }else if(v.source==='fred'&&/^\d{4}-\d{2}-\d{2}$/.test(v.last_observation||'')){
+   el.textContent='EZB-Einlagesatz: '+rate+' für Modell-Schluss '+date+' · automatisch über FRED (EZB-Daten) · Daten bis '+deDate(v.last_observation)+'. EUR-Geldmarkt/IEF sind Näherungen.';el.classList.toggle('warn',false);
+ }else if(v.source==='ecb_web'&&/^\d{4}-\d{2}-\d{2}$/.test(v.checked_at||'')){
+   el.textContent='EZB-Einlagesatz: '+rate+' für Modell-Schluss '+date+' · automatisch von der offiziellen EZB-Webseite · abgerufen am '+deDate(v.checked_at)+'. EUR-Geldmarkt/IEF sind Näherungen.';el.classList.toggle('warn',false);
  }else{
    el.textContent='EZB-Abruf nicht verfügbar – feste Rückfallebene: '+rate+' zum Modell-Schluss '+date+' (letzter eingetragener Satzwechsel '+since+'). Kann veraltet sein; bitte prüfen.';el.classList.toggle('warn',true);
  }
