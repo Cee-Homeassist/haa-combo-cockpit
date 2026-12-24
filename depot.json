@@ -36,7 +36,7 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.2407752813325819,
+          "momentum_pct": 1.240775712321296,
           "roles": [
             "Filter"
           ]
@@ -50,14 +50,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.2865735979002813,
+          "momentum_pct": 1.6406210654633713,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.16815932585100002,
+          "momentum_pct": -0.16815506582190942,
           "roles": [
             "Safe Haven"
           ]
@@ -213,6 +213,11 @@
           "kind": "close"
         },
         {
+          "date": "2026-12-22",
+          "value": 10010.48,
+          "kind": "close"
+        },
+        {
           "date": "2026-12-23",
           "value": 10011.19,
           "kind": "close"
@@ -244,28 +249,28 @@
       "momentum": [
         {
           "ticker": "SPY",
-          "momentum_pct": 1.2407752813325819,
+          "momentum_pct": 1.240775712321296,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.6949250104016989,
+          "momentum_pct": -1.6949232942711445,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -2.183005541918015,
+          "momentum_pct": -2.1830038991134337,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.750662552908699,
+          "momentum_pct": -7.7506642913792,
           "roles": [
             "Risiko"
           ]
@@ -279,14 +284,14 @@
         },
         {
           "ticker": "VNQ",
-          "momentum_pct": 6.900348641816284,
+          "momentum_pct": 6.900346102686478,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.16815932585100002,
+          "momentum_pct": -0.16815506582190942,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -294,7 +299,7 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.430711246215763,
+          "momentum_pct": -1.4307111572195579,
           "roles": [
             "Risiko"
           ]
@@ -308,7 +313,7 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.2865735979002813,
+          "momentum_pct": 1.6406210654633713,
           "roles": [
             "Safe Haven"
           ]
@@ -317,7 +322,7 @@
       "g8_ranked": [
         {
           "ticker": "VNQ",
-          "momentum_pct": 6.900348641816284,
+          "momentum_pct": 6.900346102686478,
           "top_four": true,
           "positive": true
         },
@@ -329,37 +334,37 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.2407752813325819,
+          "momentum_pct": 1.240775712321296,
           "top_four": true,
           "positive": true
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.16815932585100002,
+          "momentum_pct": -0.16815506582190942,
           "top_four": true,
           "positive": false
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.430711246215763,
+          "momentum_pct": -1.4307111572195579,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.6949250104016989,
+          "momentum_pct": -1.6949232942711445,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -2.183005541918015,
+          "momentum_pct": -2.1830038991134337,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.750662552908699,
+          "momentum_pct": -7.7506642913792,
           "top_four": false,
           "positive": false
         }
@@ -537,6 +542,11 @@
           "kind": "close"
         },
         {
+          "date": "2026-12-22",
+          "value": 10010.48,
+          "kind": "close"
+        },
+        {
           "date": "2026-12-23",
           "value": 10011.19,
           "kind": "close"
@@ -546,11 +556,11 @@
   },
   "ecb_rate": {
     "source": "ecb",
-    "last_observation": "2026-12-23",
+    "last_observation": "2026-12-24",
     "checked_at": null,
     "as_of": "2026-12-23",
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-23T23:15:48+01:00"
+  "updated_at": "2026-12-24T09:15:50+01:00"
 }
