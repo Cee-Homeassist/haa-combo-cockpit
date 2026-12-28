@@ -43,21 +43,21 @@
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.8449804439409903,
+          "momentum_pct": -0.8449786550359689,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.6851555812780583,
+          "momentum_pct": 1.6851598394027834,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.19016119537585696,
+          "momentum_pct": -0.1901589692938993,
           "roles": [
             "Safe Haven"
           ]
@@ -65,7 +65,7 @@
       ],
       "g8_ranked": [],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.8449804439409903,
+      "next_canary_momentum_pct": -0.8449786550359689,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -261,21 +261,21 @@
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.2158649106438406,
+          "momentum_pct": -1.2158660636129748,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -1.411980715302044,
+          "momentum_pct": -1.4119790595483543,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.451156690651886,
+          "momentum_pct": -7.451154946537058,
           "roles": [
             "Risiko"
           ]
@@ -296,7 +296,7 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.19016119537585696,
+          "momentum_pct": -0.1901589692938993,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -304,21 +304,21 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.7021514824182071,
+          "momentum_pct": -1.7021492870302164,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.8449804439409903,
+          "momentum_pct": -0.8449786550359689,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.6851555812780583,
+          "momentum_pct": 1.6851598394027834,
           "roles": [
             "Safe Haven"
           ]
@@ -345,37 +345,37 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.19016119537585696,
+          "momentum_pct": -0.1901589692938993,
           "top_four": true,
           "positive": false
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.2158649106438406,
+          "momentum_pct": -1.2158660636129748,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -1.411980715302044,
+          "momentum_pct": -1.4119790595483543,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.7021514824182071,
+          "momentum_pct": -1.7021492870302164,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.451156690651886,
+          "momentum_pct": -7.451154946537058,
           "top_four": false,
           "positive": false
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.8449804439409903,
+      "next_canary_momentum_pct": -0.8449786550359689,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -565,12 +565,12 @@
     }
   },
   "ecb_rate": {
-    "source": "ecb",
-    "last_observation": "2026-12-28",
+    "source": "fred",
+    "last_observation": "2026-12-23",
     "checked_at": null,
     "as_of": "2026-12-24",
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-28T13:15:56+01:00"
+  "updated_at": "2026-12-28T14:16:05+01:00"
 }
