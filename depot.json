@@ -50,7 +50,7 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7074240844975441,
+          "momentum_pct": 1.7074307396379829,
           "roles": [
             "Safe Haven"
           ]
@@ -273,7 +273,7 @@
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -1.9012778459636615,
+          "momentum_pct": -1.9012794934997412,
           "roles": [
             "Risiko"
           ]
@@ -294,7 +294,7 @@
         },
         {
           "ticker": "VNQ",
-          "momentum_pct": 8.168638280010537,
+          "momentum_pct": 8.168638768068753,
           "roles": [
             "Risiko"
           ]
@@ -309,7 +309,7 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.702149331405789,
+          "momentum_pct": -1.7021515267933773,
           "roles": [
             "Risiko"
           ]
@@ -323,7 +323,7 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7074240844975441,
+          "momentum_pct": 1.7074307396379829,
           "roles": [
             "Safe Haven"
           ]
@@ -332,7 +332,7 @@
       "g8_ranked": [
         {
           "ticker": "VNQ",
-          "momentum_pct": 8.168638280010537,
+          "momentum_pct": 8.168638768068753,
           "top_four": true,
           "positive": true
         },
@@ -362,13 +362,13 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.702149331405789,
+          "momentum_pct": -1.7021515267933773,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -1.9012778459636615,
+          "momentum_pct": -1.9012794934997412,
           "top_four": false,
           "positive": false
         },
@@ -576,11 +576,11 @@
   },
   "ecb_rate": {
     "source": "ecb",
-    "last_observation": "2026-12-28",
+    "last_observation": "2026-12-29",
     "checked_at": null,
     "as_of": "2026-12-28",
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-28T23:15:52+01:00"
+  "updated_at": "2026-12-29T09:15:51+01:00"
 }
