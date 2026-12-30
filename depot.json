@@ -36,7 +36,7 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930391363269484,
+          "momentum_pct": 1.4930387042643323,
           "roles": [
             "Filter"
           ]
@@ -50,14 +50,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7185549492231111,
+          "momentum_pct": 1.7185659120773633,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.43218113993985785,
+          "momentum_pct": -0.43217284172330506,
           "roles": [
             "Safe Haven"
           ]
@@ -264,14 +264,14 @@
       "momentum": [
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930391363269484,
+          "momentum_pct": 1.4930387042643323,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.7649405796251765,
+          "momentum_pct": -1.7649428628809445,
           "roles": [
             "Risiko"
           ]
@@ -285,7 +285,7 @@
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.979703864244881,
+          "momentum_pct": -7.979702130090708,
           "roles": [
             "Risiko"
           ]
@@ -306,7 +306,7 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.43218113993985785,
+          "momentum_pct": -0.43217284172330506,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -314,7 +314,7 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.9735960975157978,
+          "momentum_pct": -1.9735965844237562,
           "roles": [
             "Risiko"
           ]
@@ -328,7 +328,7 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7185549492231111,
+          "momentum_pct": 1.7185659120773633,
           "roles": [
             "Safe Haven"
           ]
@@ -349,25 +349,25 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930391363269484,
+          "momentum_pct": 1.4930387042643323,
           "top_four": true,
           "positive": true
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.43218113993985785,
+          "momentum_pct": -0.43217284172330506,
           "top_four": true,
           "positive": false
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.7649405796251765,
+          "momentum_pct": -1.7649428628809445,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.9735960975157978,
+          "momentum_pct": -1.9735965844237562,
           "top_four": false,
           "positive": false
         },
@@ -379,7 +379,7 @@
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.979703864244881,
+          "momentum_pct": -7.979702130090708,
           "top_four": false,
           "positive": false
         }
@@ -592,5 +592,5 @@
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-30T12:15:50+01:00"
+  "updated_at": "2026-12-30T13:15:51+01:00"
 }
