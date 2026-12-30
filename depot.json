@@ -36,28 +36,28 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930387042643323,
+          "momentum_pct": 1.4930366664487575,
           "roles": [
             "Filter"
           ]
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.921167371654158,
+          "momentum_pct": -0.9211674148217441,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7185594372457536,
+          "momentum_pct": 1.7185594748669486,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.43217911632975337,
+          "momentum_pct": -0.43217911409606513,
           "roles": [
             "Safe Haven"
           ]
@@ -65,7 +65,7 @@
       ],
       "g8_ranked": [],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.921167371654158,
+      "next_canary_momentum_pct": -0.9211674148217441,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -264,14 +264,14 @@
       "momentum": [
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930387042643323,
+          "momentum_pct": 1.4930366664487575,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.7649411479728956,
+          "momentum_pct": -1.7649388647171276,
           "roles": [
             "Risiko"
           ]
@@ -299,14 +299,14 @@
         },
         {
           "ticker": "VNQ",
-          "momentum_pct": 7.462808206300281,
+          "momentum_pct": 7.4628077214267785,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.43217911632975337,
+          "momentum_pct": -0.43217911409606513,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -314,21 +314,21 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.9735917631183542,
+          "momentum_pct": -1.9735895737927223,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.921167371654158,
+          "momentum_pct": -0.9211674148217441,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7185594372457536,
+          "momentum_pct": 1.7185594748669486,
           "roles": [
             "Safe Haven"
           ]
@@ -337,7 +337,7 @@
       "g8_ranked": [
         {
           "ticker": "VNQ",
-          "momentum_pct": 7.462808206300281,
+          "momentum_pct": 7.4628077214267785,
           "top_four": true,
           "positive": true
         },
@@ -349,25 +349,25 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930387042643323,
+          "momentum_pct": 1.4930366664487575,
           "top_four": true,
           "positive": true
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.43217911632975337,
+          "momentum_pct": -0.43217911409606513,
           "top_four": true,
           "positive": false
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -1.7649411479728956,
+          "momentum_pct": -1.7649388647171276,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.9735917631183542,
+          "momentum_pct": -1.9735895737927223,
           "top_four": false,
           "positive": false
         },
@@ -385,7 +385,7 @@
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.921167371654158,
+      "next_canary_momentum_pct": -0.9211674148217441,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -592,5 +592,5 @@
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-30T21:15:52+01:00"
+  "updated_at": "2026-12-30T22:15:49+01:00"
 }
