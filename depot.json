@@ -36,28 +36,28 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930387042643323,
+          "momentum_pct": 1.4930366664487575,
           "roles": [
             "Filter"
           ]
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.9211655841236621,
+          "momentum_pct": -0.921167371654158,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7185616812576576,
+          "momentum_pct": 1.7185594372457536,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.4321768911775353,
+          "momentum_pct": -0.43217911632975337,
           "roles": [
             "Safe Haven"
           ]
@@ -65,7 +65,7 @@
       ],
       "g8_ranked": [],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.9211655841236621,
+      "next_canary_momentum_pct": -0.921167371654158,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -264,7 +264,7 @@
       "momentum": [
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930387042643323,
+          "momentum_pct": 1.4930366664487575,
           "roles": [
             "Risiko"
           ]
@@ -278,14 +278,14 @@
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -2.138523219664959,
+          "momentum_pct": -2.138524863216576,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.979702130090708,
+          "momentum_pct": -7.979703864244881,
           "roles": [
             "Risiko"
           ]
@@ -299,14 +299,14 @@
         },
         {
           "ticker": "VNQ",
-          "momentum_pct": 7.4628077214267785,
+          "momentum_pct": 7.462808206300281,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.4321768911775353,
+          "momentum_pct": -0.43217911632975337,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -314,21 +314,21 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.9735895737927223,
+          "momentum_pct": -1.9735939081905656,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.9211655841236621,
+          "momentum_pct": -0.921167371654158,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7185616812576576,
+          "momentum_pct": 1.7185594372457536,
           "roles": [
             "Safe Haven"
           ]
@@ -337,7 +337,7 @@
       "g8_ranked": [
         {
           "ticker": "VNQ",
-          "momentum_pct": 7.4628077214267785,
+          "momentum_pct": 7.462808206300281,
           "top_four": true,
           "positive": true
         },
@@ -349,13 +349,13 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 1.4930387042643323,
+          "momentum_pct": 1.4930366664487575,
           "top_four": true,
           "positive": true
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.4321768911775353,
+          "momentum_pct": -0.43217911632975337,
           "top_four": true,
           "positive": false
         },
@@ -367,25 +367,25 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -1.9735895737927223,
+          "momentum_pct": -1.9735939081905656,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "VEA",
-          "momentum_pct": -2.138523219664959,
+          "momentum_pct": -2.138524863216576,
           "top_four": false,
           "positive": false
         },
         {
           "ticker": "VWO",
-          "momentum_pct": -7.979702130090708,
+          "momentum_pct": -7.979703864244881,
           "top_four": false,
           "positive": false
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.9211655841236621,
+      "next_canary_momentum_pct": -0.921167371654158,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -592,5 +592,5 @@
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-30T09:15:49+01:00"
+  "updated_at": "2026-12-30T10:15:57+01:00"
 }
