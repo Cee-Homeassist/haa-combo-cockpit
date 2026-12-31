@@ -81,6 +81,7 @@ function renderModel(d,key,prefix){
  const removed=v.positions.filter(x=>!next.has(x.ticker)).map(x=>`<div class="compact-row"><div>${display(x)}<div class="small">Nicht mehr vorgesehen</div></div><strong>${pct.format(x.target_pct)} % → 0,00 %</strong></div>`).join('');
  const note=v.next_signal_final===true?'Monatsschluss liegt vor; Datenkorrekturen bleiben möglich.':v.next_signal_final===false?'Vorläufig – die Vorschau kann sich bis zum Monatsschluss noch ändern.':'Status des Monatsschlusses nicht verfügbar; bitte Datenlauf prüfen.';$(prefix+'-preview').innerHTML='<div style="background:#fff7e7;border:1px solid #f1d39b;border-radius:8px;padding:9px 10px;margin:8px 0;font-size:13px;color:#854d0e;"><strong>VORSCHAU: UMSCHICHTUNG VORGESEHEN</strong><br>'+esc(note)+'</div><strong>Vorgesehene Änderungen:</strong>'+adds+removed;
 }
+const signalTicker=t=>t==='BIL'?'BIL – Geldmarkt':t;
 function signalDetails(d,key,prefix){
  const v=d.models[key],has=typeof v.next_signal_final==='boolean',isFinal=has&&v.next_signal_final;
  $(prefix+'-status').textContent=!has?'Nicht verfügbar':isFinal?'Monatsschluss liegt vor':'Vorläufig';
@@ -88,7 +89,7 @@ function signalDetails(d,key,prefix){
  const formatted=dateObj?new Intl.DateTimeFormat('de-DE',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric',timeZone:'UTC'}).format(dateObj):'nicht verfügbar';
  const why={Canary:'Defensiv · Kanarienvogel TIP ≤ 0',Filter:'Defensiv · SPY-Filter ≤ 0',Top4:'Defensiv · kein positiver Top-4-Wert',SPYI:'Investiert · SPYI'};
  const reason=why[v.next_reason]||'Signalstand';
- $(prefix+'-execution').innerHTML='<strong>'+esc(formatted)+' · vorgesehene Modell-Umsetzung</strong><div class="small">'+esc(reason)+(v.next_best_safe?' · bester Safe Haven: '+esc(v.next_best_safe):'')+'</div>';
+ $(prefix+'-execution').innerHTML='<strong>'+esc(formatted)+' · vorgesehene Modell-Umsetzung</strong><div class="small">'+esc(reason)+(v.next_best_safe?' · bester Safe Haven: '+esc(signalTicker(v.next_best_safe)):'')+'</div>';
 
 }
 function decisionPath(d,key,prefix){
@@ -99,13 +100,13 @@ function decisionPath(d,key,prefix){
  const tip=mom('TIP'),reason=v.next_reason,safe=v.next_best_safe,safe1=mom('BIL'),safe2=mom('IEF'),spy=mom('SPY');
  const steps=[];let tipText=tip===null?'Nicht verfügbar':reason==='Canary'?'Negativ oder null → defensiver Pfad':'Positiv → weitere Prüfung';
  steps.push({css:reason==='Canary'?'decision-warn':'',html:'<b>Kanarienvogel TIP: '+esc(fmt(tip))+'</b><br>'+esc(tipText)+'<br><span class="small">TIP ist nur der Signal-Check, kein Kauf.</span>'});
- const safeText='<b>Bester Safe Haven: '+esc(safe||'nicht verfügbar')+'</b><br>BIL '+esc(fmt(safe1))+' · IEF '+esc(fmt(safe2));
+ const safeText='<b>Bester Safe Haven: '+esc(signalTicker(safe||'nicht verfügbar'))+'</b><br>BIL (Geldmarkt) '+esc(fmt(safe1))+' · IEF '+esc(fmt(safe2));
  if(reason==='Canary')steps.push({html:safeText+'<br><span class="small">'+'SPY-Filter'+' entfällt, weil TIP nicht positiv ist.</span>'});
  else {
   steps.push({html:'<b>SPY-Filter: '+esc(fmt(spy))+'</b><br>'+(reason==='Filter'?'Nicht positiv → defensiver Pfad':'Positiv → SPYI-Regel erfüllt')+'<br><span class="small">SPY ist hier nur der Filter, kein Kauf.</span>'});
   if(reason==='Filter')steps.push({html:safeText});
  }
- const result=(v.next_preview||[]).map(x=>'<b>'+esc(x.ticker)+' · '+pct.format(x.target_pct)+' %</b><br><span class="small">'+esc(x.name||'ETF-Angabe fehlt')+' · ISIN '+esc(x.isin||'nicht verfügbar')+'</span>').join('<br>');
+ const result=(v.next_preview||[]).map(x=>'<b>'+esc(signalTicker(x.ticker))+' · '+pct.format(x.target_pct)+' %</b><br><span class="small">'+esc(x.name||'ETF-Angabe fehlt')+' · ISIN '+esc(x.isin||'nicht verfügbar')+'</span>').join('<br>');
  steps.push({css:'decision-good',html:'<b>Vorschau-Zielallokation</b><br>'+(result||'Nicht verfügbar')});
  let html=steps.map((x,i)=>`${i?'<div class="decision-arrow">↓</div>':''}<div class="decision-step"><div class="decision-num">${i+1}</div><div class="decision-text ${x.css||''}">${x.html}</div></div>`).join('');
  $(prefix+'-path').innerHTML='<div class="decision"><div class="decision-title">SO ENTSTEHT DAS VORSCHAU-SIGNAL</div><div class="decision-sub">Kursstand '+esc(deDate(v.momentum_asof))+' · '+(v.next_signal_final?'Monatsschluss liegt vor; Datenkorrekturen möglich':'vor Monatsende noch veränderlich')+'</div>'+html+'</div>';
@@ -116,7 +117,7 @@ function momentumDetails(d,key,prefix){
  if(!Array.isArray(rows)||!rows.length){$(prefix+'-momentum').textContent='Momentum nach dem nächsten erfolgreichen Datenlauf verfügbar.';return}
  const canary=rows.find(x=>Array.isArray(x.roles)&&x.roles.includes('Kanarienvogel'));
  const sorted=rows.filter(x=>!(Array.isArray(x.roles)&&x.roles.includes('Kanarienvogel'))).sort((a,b)=>{const av=a.momentum_pct==null?NaN:Number(a.momentum_pct),bv=b.momentum_pct==null?NaN:Number(b.momentum_pct);return (Number.isFinite(bv)?bv:-Infinity)-(Number.isFinite(av)?av:-Infinity)});
- const list=sorted.map(x=>{const n=x.momentum_pct==null?NaN:Number(x.momentum_pct),color=n>0?'#087b59':n<0?'#b52b3a':'#536b85';return `<div style="display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #edf2f7;padding:6px 0"><span><strong>${esc(x.ticker)}</strong> <span class="small">· ${esc((x.roles||[]).join(' / '))}</span></span><strong style="color:${color};white-space:nowrap">${Number.isFinite(n)?(n>0?'+':'')+pct.format(n)+' %':'–'}</strong></div>`}).join('');
+ const list=sorted.map(x=>{const n=x.momentum_pct==null?NaN:Number(x.momentum_pct),color=n>0?'#087b59':n<0?'#b52b3a':'#536b85';return `<div style="display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #edf2f7;padding:6px 0"><span><strong>${esc(signalTicker(x.ticker))}</strong> <span class="small">· ${esc((x.roles||[]).join(' / '))}</span></span><strong style="color:${color};white-space:nowrap">${Number.isFinite(n)?(n>0?'+':'')+pct.format(n)+' %':'–'}</strong></div>`}).join('');
  $(prefix+'-momentum').innerHTML='<div class="small" style="margin:8px 0 2px;font-weight:700">Übrige Werte · nach Momentum sortiert ↓</div>'+list;
 }
 function metricsAndMatrix(d,key,prefix){
@@ -176,4 +177,4 @@ function renderCurrentSignal(d){
 }
 
 async function refresh(){try{let r=await fetch('depot.json',{cache:'no-store'});if(!r.ok)throw Error('Noch kein Depotstand veröffentlicht');let d=await r.json();if(d.schema!==1||d.start_date!=='2027-01-01'||d.start_eur!==10000||!d.models||!Number.isFinite(Date.parse(d.updated_at)))throw Error('Ungültiger Depotstand');renderRate(d);renderModel(d,'SIMPLE','simple');metricsAndMatrix(d,'SIMPLE','simple');signalDetails(d,'SIMPLE','simple');momentumDetails(d,'SIMPLE','simple');decisionPath(d,'SIMPLE','simple');renderMixed(d);renderCurrentSignal(d);renderEquity(d);$('updated').textContent=stamp.format(new Date(d.updated_at))+' Uhr';$('closed').textContent=deDate(d.close_asof);$('error').style.display='none';last=d}catch(e){$('error').textContent=last?'Aktualisierung fehlgeschlagen – der letzte erfolgreiche Stand bleibt sichtbar.':'Noch kein gültiger Depotstand verfügbar.';$('error').style.display='block'}}$('refresh').addEventListener('click',refresh);refresh()})();
-</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a72af34f5e49aa84',t:'MTc5ODczNzU3OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a72af34f5e49aa84',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a72af6733b4adb0e',t:'MTc5ODczNzcwOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a72af6733b4adb0e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
