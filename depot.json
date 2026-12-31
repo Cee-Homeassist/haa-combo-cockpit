@@ -36,7 +36,7 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 0.5749691253874256,
+          "momentum_pct": 0.574969553541757,
           "roles": [
             "Filter"
           ]
@@ -50,14 +50,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7408342019009981,
+          "momentum_pct": 1.740838576169551,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.3991739467525096,
+          "momentum_pct": -0.39917192247136135,
           "roles": [
             "Safe Haven"
           ]
@@ -252,5 +252,5 @@
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-31T14:27:02+01:00"
+  "updated_at": "2026-12-31T14:30:04+01:00"
 }
