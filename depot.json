@@ -50,14 +50,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7408406683060873,
+          "momentum_pct": 1.7408429889929855,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.3991739489866031,
+          "momentum_pct": -0.39917192023693204,
           "roles": [
             "Safe Haven"
           ]
@@ -276,7 +276,7 @@
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -3.286839625057844,
+          "momentum_pct": -3.2868418729404074,
           "roles": [
             "Risiko"
           ]
@@ -304,14 +304,14 @@
         },
         {
           "ticker": "VNQ",
-          "momentum_pct": 5.9849692046543,
+          "momentum_pct": 5.984971722041793,
           "roles": [
             "Risiko"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.3991739489866031,
+          "momentum_pct": -0.39917192023693204,
           "roles": [
             "Risiko",
             "Safe Haven"
@@ -319,7 +319,7 @@
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -2.319059969894238,
+          "momentum_pct": -2.319057744187197,
           "roles": [
             "Risiko"
           ]
@@ -333,7 +333,7 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7408406683060873,
+          "momentum_pct": 1.7408429889929855,
           "roles": [
             "Safe Haven"
           ]
@@ -342,7 +342,7 @@
       "g8_ranked": [
         {
           "ticker": "VNQ",
-          "momentum_pct": 5.9849692046543,
+          "momentum_pct": 5.984971722041793,
           "top_four": true,
           "positive": true
         },
@@ -360,13 +360,13 @@
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.3991739489866031,
+          "momentum_pct": -0.39917192023693204,
           "top_four": true,
           "positive": false
         },
         {
           "ticker": "TLT",
-          "momentum_pct": -2.319059969894238,
+          "momentum_pct": -2.319057744187197,
           "top_four": false,
           "positive": false
         },
@@ -378,7 +378,7 @@
         },
         {
           "ticker": "IWM",
-          "momentum_pct": -3.286839625057844,
+          "momentum_pct": -3.2868418729404074,
           "top_four": false,
           "positive": false
         },
@@ -602,5 +602,5 @@
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-31T11:15:47+01:00"
+  "updated_at": "2026-12-31T13:15:42+01:00"
 }
