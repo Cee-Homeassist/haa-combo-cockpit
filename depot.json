@@ -2,7 +2,7 @@
   "schema": 1,
   "start_date": "2027-01-01",
   "start_eur": 10000.0,
-  "close_asof": "2026-12-30",
+  "close_asof": "2026-12-31",
   "models": {
     "SIMPLE": {
       "status": "pending_start",
@@ -19,48 +19,48 @@
           "isin": "LU1190417599"
         }
       ],
-      "momentum_asof": "2026-12-30",
+      "momentum_asof": "2026-12-31",
       "momentum": [
         {
           "ticker": "SPYI",
-          "momentum_pct": -0.4731871161621437,
+          "momentum_pct": -1.2501165599935553,
           "roles": [
             "Anlage"
           ]
         },
         {
           "ticker": "SPY",
-          "momentum_pct": 0.5749671060052003,
+          "momentum_pct": -0.27968711436732185,
           "roles": [
             "Filter"
           ]
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.9878291170068415,
+          "momentum_pct": -1.473511699196592,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7408320237368657,
+          "momentum_pct": 1.7853777565722206,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.3991698959557838,
+          "momentum_pct": -1.4112454904695981,
           "roles": [
             "Safe Haven"
           ]
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.9878291170068415,
+      "next_canary_momentum_pct": -1.473511699196592,
       "next_best_safe": "BIL",
-      "next_signal_final": false,
+      "next_signal_final": true,
       "next_execution_date": "2027-01-04",
       "signal_history": [],
       "history": []
@@ -84,9 +84,9 @@
     "source": "ecb",
     "last_observation": "2026-12-31",
     "checked_at": null,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-31T22:15:56+01:00"
+  "updated_at": "2026-12-31T23:15:41+01:00"
 }
