@@ -43,28 +43,28 @@
         },
         {
           "ticker": "TIP",
-          "momentum_pct": -0.9878273306790253,
+          "momentum_pct": -0.9878291601453842,
           "roles": [
             "Kanarienvogel"
           ]
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.740838576169551,
+          "momentum_pct": 1.7408342296852897,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.39917192247136135,
+          "momentum_pct": -0.39917192023693204,
           "roles": [
             "Safe Haven"
           ]
         }
       ],
       "next_reason": "Canary",
-      "next_canary_momentum_pct": -0.9878273306790253,
+      "next_canary_momentum_pct": -0.9878291601453842,
       "next_best_safe": "BIL",
       "next_signal_final": false,
       "next_execution_date": "2027-01-04",
@@ -252,5 +252,5 @@
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-31T14:30:04+01:00"
+  "updated_at": "2026-12-31T14:34:28+01:00"
 }
