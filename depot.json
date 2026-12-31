@@ -44,14 +44,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.740834278084935,
+          "momentum_pct": 1.7408342682397826,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -0.39917192023693204,
+          "momentum_pct": -0.399174148361095,
           "roles": [
             "Safe Haven"
           ]
@@ -88,5 +88,5 @@
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-31T18:22:43+01:00"
+  "updated_at": "2026-12-31T18:32:43+01:00"
 }
