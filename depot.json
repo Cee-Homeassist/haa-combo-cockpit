@@ -30,7 +30,7 @@
         },
         {
           "ticker": "SPY",
-          "momentum_pct": -0.27968711436732185,
+          "momentum_pct": -0.2796851121452171,
           "roles": [
             "Filter"
           ]
@@ -44,14 +44,14 @@
         },
         {
           "ticker": "BIL",
-          "momentum_pct": 1.7853777565722206,
+          "momentum_pct": 1.7853796684677903,
           "roles": [
             "Safe Haven"
           ]
         },
         {
           "ticker": "IEF",
-          "momentum_pct": -1.4112454904695981,
+          "momentum_pct": -1.4112414830460245,
           "roles": [
             "Safe Haven"
           ]
@@ -82,11 +82,11 @@
   },
   "ecb_rate": {
     "source": "ecb",
-    "last_observation": "2026-12-31",
+    "last_observation": "2027-01-01",
     "checked_at": null,
     "as_of": "2026-12-31",
     "deposit_rate_pct": 2.75,
     "effective_date": "2026-12-23"
   },
-  "updated_at": "2026-12-31T23:15:41+01:00"
+  "updated_at": "2027-01-01T09:15:40+01:00"
 }
